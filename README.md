@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7B2FF7,100:00E5FF&height=220&section=header&text=Samuel%20Souza&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20IT%20Support&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Samuel Souza — Full Stack Developer • IT Support"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=00E5FF&center=true&vCenter=true&width=640&lines=Dev+Full+Stack+%7C+PHP+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Next.js;Infraestrutura+%26+Suporte+de+TI+em+ambiente+hospitalar;Estudante+de+Engenharia+de+Software" alt="Dev Full Stack | Infraestrutura & Suporte de TI | Engenharia de Software"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=00E5FF&center=true&vCenter=true&width=640&lines=Dev+Full+Stack+%7C+PHP+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Next.js;Suporte+ao+usu%C3%A1rio+%26+TI+em+ambiente+hospitalar;Estudante+de+Engenharia+de+Software" alt="Dev Full Stack | Suporte ao usuário & TI | Engenharia de Software"/>
 
 <br/>
 
@@ -18,11 +18,11 @@
 
 Sou **Técnico em Informática Nível II** no **Hospital Jorge Saade** e estudante do 2º período de **Engenharia de Software** na **UniCatólica**, em Palmas (TO).
 
-Meu trabalho fica entre dois mundos: **desenvolvo sistemas web internos** que organizam e automatizam rotinas do hospital, e **cuido da infraestrutura** que mantém tudo funcionando, como servidores, Active Directory, redes, impressoras e o suporte aos colaboradores.
+Meu dia a dia tem dois pontos fortes: **desenvolvimento**, criando sistemas web internos que organizam e automatizam rotinas do hospital, e **suporte ao usuário**, ajudando os colaboradores a resolver problemas e a tirar o melhor da tecnologia. Também dou apoio à infraestrutura, com servidores, Active Directory, redes e impressoras.
 
-Trabalhar com TI em um hospital me ensinou que tecnologia precisa ser confiável, porque cada sistema que para afeta a operação inteira. É com essa mentalidade que eu construo software: soluções simples, úteis e feitas para resolver problemas reais. Também levo isso para projetos próprios, como o app da Congregação Nova Jerusalém e o sistema de escalas do grupo de louvor Shekinah.
+Trabalhar com TI em um hospital me ensinou que tecnologia precisa ser confiável e fácil de usar, porque cada sistema que para afeta a operação inteira. É com essa mentalidade que eu construo software: soluções simples, úteis e feitas para resolver problemas reais. Também levo isso para projetos próprios, como o app da Congregação Nova Jerusalém e o sistema de escalas do grupo de louvor Shekinah.
 
-- **Agora:** desenvolvimento web, sistemas internos e infraestrutura no Hospital Jorge Saade
+- **Agora:** desenvolvimento de sistemas internos e suporte ao usuário no Hospital Jorge Saade
 - **Estudando:** desenvolvimento web, arquitetura de sistemas, banco de dados e infraestrutura
 - **Objetivo:** crescer na área de desenvolvimento de software e infraestrutura e encarar novos desafios
 - **Fora do código:** games 🎮
@@ -33,11 +33,11 @@ Trabalhar com TI em um hospital me ensinou que tecnologia precisa ser confiável
 
 I'm an **IT Technician (Level II)** at **Hospital Jorge Saade** and a second-term **Software Engineering** student at **UniCatólica**, in Palmas, Brazil.
 
-My work bridges two worlds: I **build internal web systems** that organize and automate hospital routines, and I **take care of the infrastructure** that keeps everything running: servers, Active Directory, networks, printers, and user support.
+My strengths are **development**, building internal web systems that organize and automate hospital routines, and **user support**, helping staff solve problems and get the most out of technology. I also support the infrastructure side, with servers, Active Directory, networks and printers.
 
-Working in IT at a hospital taught me that technology has to be reliable, because when a system goes down the whole operation feels it. That's the mindset I bring to software: simple, useful solutions built to solve real problems. I also bring it to my own projects, like the Nova Jerusalém congregation app and the Shekinah worship team scheduling system.
+Working in IT at a hospital taught me that technology has to be reliable and easy to use, because when a system goes down the whole operation feels it. That's the mindset I bring to software: simple, useful solutions built to solve real problems. I also bring it to my own projects, like the Nova Jerusalém congregation app and the Shekinah worship team scheduling system.
 
-- **Now:** web development, internal systems and infrastructure at Hospital Jorge Saade
+- **Now:** internal systems development and user support at Hospital Jorge Saade
 - **Learning:** web development, software architecture, databases and infrastructure
 - **Goal:** grow in software development and infrastructure and take on new challenges
 - **Off the keyboard:** gaming 🎮
@@ -63,7 +63,7 @@ Working in IT at a hospital taught me that technology has to be reliable, becaus
 </td>
 <td width="33%" valign="top">
 
-**🖥️ Infraestrutura & Redes**
+**🖥️ Apoio à Infraestrutura**
 
 - Active Directory: usuários, grupos e permissões
 - GPO, scripts de logon em VBScript e mapeamento de unidades
